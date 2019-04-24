@@ -1,0 +1,11 @@
+- [x] npm stracture
+- [] markdown
+   - [x] 基本语法
+   - []  流程图
+   - [] 序列图
+   - [] 甘特图
+   - [] 表格
+   - [] 数学公式
+- [] Promise Feature
+- [] bind function
+- [] 
