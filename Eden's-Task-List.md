@@ -1,5 +1,5 @@
 - [x] npm stracture
-- [] markdown
+- [ ] markdown
    - [x] 基本语法
    - [ ]  流程图
    - [ ] 序列图
@@ -8,4 +8,4 @@
    - [ ] 数学公式
 - [ ] Promise Feature
 - [ ] bind function
-- [ ] 
+- [ ] others
